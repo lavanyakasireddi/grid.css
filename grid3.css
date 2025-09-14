@@ -1,0 +1,26 @@
+.container{
+    display:grid;
+    gap:10px;
+    grid-template-columns: 80px 200px 200px;
+    grid-template-rows:60px 80px 80px 60px;
+    
+
+}
+.container>*{
+    background-color: rgb(6, 193, 6);
+    padding: 10px;
+    border:2px solid;
+}
+.header{
+   
+    grid-column: 1/4;
+}
+.sidebar{
+    grid-row: 2/4;
+}
+.content1{
+    grid-column: 2/4;
+}
+.footer{
+    grid-column: 1/4;
+}
